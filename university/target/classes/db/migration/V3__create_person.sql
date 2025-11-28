@@ -1,0 +1,6 @@
+CREATE TABLE person (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    surname VARCHAR(100) NOT NULL,
+    idnp VARCHAR(13) NOT NULL
+);
